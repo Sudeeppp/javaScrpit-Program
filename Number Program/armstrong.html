@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Armstrong number</h1>
+    <script>
+        let n=153;let c=0; let org =n; let p = n; let sum = 0;let res=0; 
+        
+        while(n>0){
+            c++;
+            n=Math.trunc(n/10);
+        }
+        n = org;
+        while(n>0){
+            res=n%10;
+            let pro = 1;
+            for(let i=1;i<=c;i++){
+                pro=res*pro;
+            }
+            sum=sum+pro;
+            n = Math.trunc(n/10);
+        }
+        if(sum==org){
+            console.log("Armstrong"); 
+        }
+        else{
+            console.log("not");
+            
+        }
+        
+    </script>
+</body>
+
+</html>

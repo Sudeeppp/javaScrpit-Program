@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>ip-aabbaaaccccd</h1>
+    <h2>op-a2b2a3c4d1</h2>
+    <script>
+        let ip="aabbccccaaad"
+        let res=""
+        let c =1;
+        for(let i=0;i<ip.length;i++){
+            if(ip[i] ==ip[i+1]){   
+                c++;
+            }
+            else{
+                res+=ip[i]+c;
+                c=1;
+            }
+        }
+        console.log(res);
+        
+    </script>
+</body>
+</html>

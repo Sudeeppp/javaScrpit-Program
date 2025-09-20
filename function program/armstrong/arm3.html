@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Armstrong number in a range print lAST 3 number</h1>
+
+    <script>
+        let m = + prompt("Enter starting Range");
+        let n = + prompt("Enter ending Range");
+
+        function isArmstrong(n) {
+            let org = n;
+            let sum = 0;
+            let c = 0;
+            let rem = 0;
+            if (n < 10) return false;
+            while (n > 0) {
+                c++;
+                n = Math.trunc(n / 10);
+            }
+            n = org;
+            while (n > 0) {
+                rem = n % 10;
+                let mul = 1;
+                for (let i = 1; i <= c; i++) {
+                    mul *= rem;
+                }
+                sum += mul;
+                n = Math.trunc(n / 10);
+            }
+            if (sum == org) {
+                return true;
+            }
+            else
+                return false;
+        }
+
+
+        function range(a, b) {
+            let c = 0;
+            for (let k = b; k >= a; k--) {
+                if (isArmstrong(k)) {
+                    c++;
+                    console.log(k);
+                    if (c == 3) break;
+
+                }
+
+            }
+        }
+        range(m, n);
+
+    </script>
+</body>
+
+</html>

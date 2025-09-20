@@ -1,0 +1,17 @@
+<script>
+    debugger;
+    function testHack() {
+    var test = [];
+    for (var z = 0; z < 5; z++) {
+        test[z] = function foo() {
+                return z;
+            };
+    }
+    z=100
+    return test;
+}
+var testArray = testHack();
+console.log(testArray[0])
+console.log(testArray[2]());
+
+    </script>

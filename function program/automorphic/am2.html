@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>automorphic</title>
+</head>
+
+<body>
+    <h1>Automorphic in a Range and print 1st 4 number </h1>
+
+    <script>
+        let m = + prompt("Enter starting Range");
+        let n = + prompt("Enter ending Range");
+
+        function isAutomorphic(n) {
+            let sq = n * n;
+            let flag = true;
+            while (n > 0) {
+                if (n % 10 != sq % 10) {
+                    flag = false;
+                    break;
+                }
+                n = Math.trunc(n / 10);
+                sq = Math.trunc(sq / 10);
+            }
+            if (flag) {
+                return true;
+            }
+            else {
+                return false;
+
+            }
+        }
+
+        function range(a, b) {
+            let c=0;
+            for (let k = a; k <= b; k++) {
+                if (isAutomorphic(k)) 
+                {
+                    c++;
+                    console.log(k);
+                    if(c==4) break;
+                }
+
+            }
+        }
+        range(m, n);
+    </script>
+</body>
+
+</html>

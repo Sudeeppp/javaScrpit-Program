@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Palindrome number</h1>
+    <script>
+        let n=141;let rev=0;let p=n;
+        while(n>0){
+            let res=n%10;
+            rev=(rev*10)+res;
+            n=Math.trunc(n/10);
+        }
+        if(p==rev){
+            console.log("palindrome");
+            
+        }
+        else
+        {
+            console.log("not");
+            
+        }
+    </script>
+</body>
+
+</html>

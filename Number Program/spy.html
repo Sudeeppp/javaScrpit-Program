@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        let n=22;
+        let sum=0;
+        let m=1;
+        while(n>0){
+            let res=n%10;
+            sum+=res;
+            m*=res;
+            n=Math.trunc(n/10);
+        }
+        if(sum==m){
+            console.log("spy");
+            
+        }
+        else{
+            console.log("not");
+            
+        }
+        
+    </script>
+</head>
+<body>
+    <h1>Spy number</h1>
+</body>
+</html>

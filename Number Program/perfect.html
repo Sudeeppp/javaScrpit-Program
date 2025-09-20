@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Perfect number</h1>
+    <script>
+        let n=28;let sum=0;
+        for(let i=1;i<=Math.trunc(n/2);i++)
+        {
+            if(n%i==0){
+                sum+=i;
+            }
+        }
+        if(sum==n){
+            console.log("perfect");
+            
+        }
+        else{
+            console.log("not");
+            
+        }
+    </script>
+</body>
+</html>

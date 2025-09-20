@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1>string occurence of word</h1>
+
+    <script>
+        let str = 'happy happy birthday';
+        let arr = str.split(' ');
+        let minc=arr.length;
+        let minword='';
+        //console.log(arr);
+        for (let i = 0; i < arr.length; i++) {
+            if (arr[i] == '') continue;
+            let c = 1;
+            for (let j = i + 1; j < arr.length; j++) {
+                if (arr[i] == arr[j]) {
+                    c++;
+                    arr[j] = '';
+                }
+            }
+            if(c<minc){
+                minc=c;
+                minword=arr[i];
+            }
+            console.log(`${minword} =${minc}`);
+
+        }
+
+    </script>
+</body>
+
+</html>

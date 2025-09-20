@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>i/p="Hello world</h1>
+    <h2>o/p = h-1 e-1 l-3 .....</h2>
+
+    <script>
+        let str ="Hello world"
+        let result ="";
+        let charCount={};
+        for(let i=0; i<str.length;i++){
+            if(charCount[str[i]]){
+                charCount[str[i]]=charCount[str[i]]+1
+            }
+            else{
+                charCount[str[i]] =1;
+            }
+        }
+
+        for(let key in charCount){
+            if(key == " ") continue
+            result +=key+"->"+charCount[key] + "\n"
+        }
+        console.log(result);
+        
+    </script>
+</body>
+</html>

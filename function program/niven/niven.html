@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niven</title>
+</head>
+
+<body>
+    <h1> Niven number in a range </h1>
+
+    <script>
+
+        let m = + prompt("Enter starting Range");
+        let n = + prompt("Enter ending Range");
+
+        function isNiven(n) {
+            let temp = n;
+            let rem = 0;
+            let sum = 0;
+            while (n > 0) {
+                rem = n % 10;
+                sum += rem;
+                n = Math.trunc(n / 10);
+            }
+            if (temp % sum == 0) return true;
+            else return false;
+        }
+
+        function range(a, b) {
+                
+                for (let k = a; k <= b; k++) {
+                    if (isNiven(k)) {
+                       console.log(k);
+                       
+                    }
+
+                }
+            }
+            range(m, n);
+    </script>
+</body>
+
+</html>

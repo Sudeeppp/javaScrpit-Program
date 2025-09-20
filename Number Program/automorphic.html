@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>automorphic</h1>
+    <script>
+        let n=25;
+        let sq=n*n;
+        let flag=true;
+        while(n>0){
+            if(n%10!=sq%10){
+                flag=false;
+                break;
+            }
+            n=Math.trunc(n/10);
+            sq=Math.trunc(sq/10);
+        }
+        if(flag){
+            console.log("automorphic"); 
+        }
+        else{
+            console.log("not");
+            
+        }
+    </script>
+</body>
+</html>

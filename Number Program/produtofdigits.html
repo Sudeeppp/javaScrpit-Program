@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Count digits</h1>
+    <script>
+        let n=1236;
+        let m=1;
+        while(n>0){
+            let res=n%10;
+            m*=res;
+            n=Math.trunc(n/10);
+        }
+        console.log(m);
+        
+
+    </script>
+</body>
+
+</html>
